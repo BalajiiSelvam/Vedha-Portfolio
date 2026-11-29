@@ -1,0 +1,6 @@
+{
+  "name": "Adrian Vance — Portfolio",
+  "description": "A minimal dark-themed personal portfolio constructed in real time by multiple animated cursors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
