@@ -13,7 +13,7 @@ export interface ContactChannelRecord {
   tintBg: string;
 }
 
-export const PLACEHOLDER_EMAIL = 'your.email@gmail.com';
+export const PLACEHOLDER_EMAIL = 'vedhashreeselvam15118@gmail.com';
 
 export const CONTACT_CHANNELS: ContactChannelRecord[] = [
   {
@@ -32,8 +32,8 @@ export const CONTACT_CHANNELS: ContactChannelRecord[] = [
   {
     id: 'linkedin',
     label: 'LinkedIn',
-    value: 'linkedin.com/in/your-username',
-    href: 'https://www.linkedin.com/in/your-username/',
+    value: 'linkedin.com/in/vedhashree-selvam-1b0847427/',
+    href: 'https://www.linkedin.com/in/vedhashree-selvam-1b0847427/',
     external: true,
     accentHex: '#0A66C2',
     borderActive: 'rgba(10, 102, 194, 0.42)',
@@ -45,8 +45,8 @@ export const CONTACT_CHANNELS: ContactChannelRecord[] = [
   {
     id: 'github',
     label: 'GitHub',
-    value: 'github.com/your-username',
-    href: 'https://github.com/your-username',
+    value: 'github.com/vedhashreeselvam',
+    href: 'https://github.com/vedhashreeselvam',
     external: true,
     accentHex: '#BB9AF7',
     borderActive: 'rgba(187, 154, 247, 0.34)',
