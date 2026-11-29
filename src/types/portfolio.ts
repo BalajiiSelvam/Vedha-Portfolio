@@ -16,14 +16,14 @@ export const NAV_ITEMS: NavItemId[] = [
 ];
 
 export const PORTFOLIO_CONTENT = {
-  firstName: 'Adrian',
-  lastName: 'Vance',
-  fullName: 'Adrian Vance',
+  firstName: 'VedhaShree',
+  lastName: 'Selvam',
+  fullName: 'VedhaShree Selvam',
   aboutHeading: 'About Me',
   aboutDescription:
-    'I am a software engineer and interface architect crafting fast, resilient web applications. My work blends disciplined systems engineering with refined visual design to build expressive, enduring digital products.',
+    'An enthusiastic and driven engineering graduate with a strong passion for continuous learning, analytical thinking, and problem-solving. A proactive team player who values collaboration, embraces challenges, and is eager to contribute to innovative projects while continuously expanding technical expertise',
   portraitUrl: '/src/assets/images/profile_portrait_1795916791916.jpg',
-  portraitAlt: 'Studio portrait of Adrian Vance',
+  portraitAlt: 'Studio portrait of VedhaShree Selvam',
 } as const;
 
 export type CursorId =
