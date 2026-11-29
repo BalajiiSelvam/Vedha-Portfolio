@@ -22,7 +22,7 @@ export const PORTFOLIO_CONTENT = {
   aboutHeading: 'About Me',
   aboutDescription:
     'An enthusiastic and driven engineering graduate with a strong passion for continuous learning, analytical thinking, and problem-solving. A proactive team player who values collaboration, embraces challenges, and is eager to contribute to innovative projects while continuously expanding technical expertise',
-  portraitUrl: '/src/assets/images/profile_portrait_1795916791916.jpg',
+  portraitUrl: '/src/assets/images/profile_portrait_1795916791916.jpeg',
   portraitAlt: 'Studio portrait of VedhaShree Selvam',
 } as const;
 
